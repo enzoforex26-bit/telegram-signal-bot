@@ -166,4 +166,4 @@ Guangzhou, above all Baiyun District, is China's cosmetics OEM capital. It has a
 - Canton Fair dates and its personal-care exhibitor categories were not researched.
 - No exhibitor lists from CBE or Cosmoprof Asia were retrievable (fetch blocked).
 - No data on Shanghai-based small-MOQ body-wash OEMs (e.g. in Fengxian's "Oriental Beauty Valley"). Not covered by the search results.
-- Government cluster figures use inconsistent definitions (all enterprises vs above designated size; cluster vs district scale) and cannot be reconciled exactly.
+- Government cluster figures use inconsistent definitions (all enterprises vs above designated size; cluster vs district scale) and cannot be reconciled exactly. A search summary also mentioned a 2024 "cluster output value" of CNY 13.83 bn, apparently a narrower scope than the CNY 36.14 bn figure, but its source page could not be identified.
